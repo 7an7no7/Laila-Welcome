@@ -176,7 +176,6 @@
                     el.innerHTML += '<br>';
                     continue;
                 }
-                if (char === 'b' || char === 'r' || char === '>') continue; // Skip br tags inner chars
 
                 el.innerHTML += char;
                 await sleep(speed);
